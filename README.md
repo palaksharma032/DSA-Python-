@@ -48,10 +48,9 @@ The goal is strong algorithmic thinking, independent problem solving, and a reus
 
 | | |
 |---|---|
-| **Topic** | Binary Search |
-| **Period** | November 2026 |
+| **Topic** | Sorting |
+| **Period** | December 2026 |
 | **Status** | In Progress |
-| **Next up** | Two Pointers |
 
 **[View Binary Search notes and solutions →](./Binary-Search)*
 
