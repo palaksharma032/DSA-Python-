@@ -52,8 +52,6 @@ The goal is strong algorithmic thinking, independent problem solving, and a reus
 | **Period** | December 2026 |
 | **Status** | In Progress |
 
-**[View Binary Search notes and solutions →](./Binary-Search)*
-
 ---
 
 ## Roadmap and Progress
